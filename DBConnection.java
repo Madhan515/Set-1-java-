@@ -173,7 +173,6 @@ class DBConnection {
         }
     }
 
-    
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);
@@ -222,3 +221,4 @@ class DBConnection {
         sc.close();
     }
 }
+
