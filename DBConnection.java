@@ -4,7 +4,7 @@ package Day8Task;
 import java.sql.*;
 import java.util.Scanner;
 
-// Database Connection Class
+
 class DBConnection {
 
     public static Connection getConnection() {
@@ -68,7 +68,7 @@ class DBConnection {
         }
     }
 
-    // 2. View Students
+   
     public static void viewStudents() {
 
         try {
@@ -109,7 +109,7 @@ class DBConnection {
         }
     }
 
-    // 3. Update Student
+    
     public static void updateStudent(Scanner sc) {
 
         try {
@@ -143,7 +143,6 @@ class DBConnection {
         }
     }
 
-    // 4. Delete Student
     public static void deleteStudent(Scanner sc) {
 
         try {
@@ -174,7 +173,7 @@ class DBConnection {
         }
     }
 
-    // 5. Main Method
+    
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);
